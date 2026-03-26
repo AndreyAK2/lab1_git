@@ -1,2 +1,1 @@
-Строка conflict1
-Строка conflict2
+Ветка main
